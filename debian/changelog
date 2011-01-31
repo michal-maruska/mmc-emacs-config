@@ -1,0 +1,30 @@
+mmc-emacs-config (1.3.1) lucid; urgency=low
+
+  * fix for Git (frame-update-faces)
+
+ -- Michal Maruska <mmaruska@gmail.com>  Mon, 11 Oct 2010 18:39:58 +0300
+
+mmc-emacs-config (1.3) lucid; urgency=low
+
+  * public release
+
+ -- Michal Maruska <mmaruska@gmail.com>  Wed, 23 Jun 2010 23:56:08 +0300
+
+mmc-emacs-config (1.2-1ubuntu1) gutsy; urgency=low
+
+  * mmc-email
+
+ -- Michal Maruska <michal@ruska.it>  Mon, 14 Apr 2008 12:24:14 +0200
+
+mmc-emacs-config (1.1-1) gutsy; urgency=low
+
+  * new version
+
+ -- Michal Maruska <michal@ruska.it>  Mon, 10 Dec 2007 23:40:06 +0100
+
+mmc-emacs-config (1-1) unstable; urgency=low
+
+  * Initial release
+
+ -- Michal Maruska <michal@ruska.it>  Mon, 24 Sep 2007 15:13:32 +0400
+

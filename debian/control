@@ -1,0 +1,12 @@
+Source: mmc-emacs-config
+Section: editors
+Priority: extra
+Maintainer: Michal Maruska <mmaruska@gmail.com>
+Build-Depends: cdbs, debhelper, debhelper (>= 5), emacs22 | emacsen
+Standards-Version: 3.7.2
+
+Package: mmc-emacs-config
+Architecture: all
+Depends: emacsen
+Description: mmc's configuration. not for general use!?
+ 

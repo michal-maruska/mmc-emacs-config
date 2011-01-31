@@ -1,0 +1,63 @@
+!            Emacs*Font: fontset-normal                                                                              
+!            Emacs*Fontset-0:-xos4-terminus-med ium-*-*-*-14-*-*-*-*-*-fontset-normal,\                              
+!            mule-unic ode-2500-33ff:-gnu-unifont-*-*-*-*-16-*-*-*-*-*-is o10646-1,\                                 
+!            mule-unicode-e000-ffff:-gnu-unifont-*- *-*-*-16-*-*-*-*-*-iso10646-1,\                                  
+!            mule-unicode-0100 -24ff:-gnu-unifont-*-*-*-*-16-*-*-*-*-*-iso10646-1                                    
+
+! +60+63
+Emacs.geometry: 130x60+0+0
+Emacs.minibuffer: 1
+Emacs.verticalScrollBars: on
+! off
+
+!Emacs.Font:-*-lucidatypewriter-medium-r-normal-*-12-*-*-*-*-*-fontset-startup
+
+Emacs.Font:-*-lucidatypewriter-medium-r-normal-*-20-*-*-*-*-*-*
+
+
+! Small font
+!-----------
+Emacs.Fontset-0: -*-fixed-medium-r-normal-*-12-*-*-*-*-*-fontset-0,\
+ latin-iso8859-2: -*-lucidatypewriter-medium-r-normal-*-12-*-*-*-*-*-iso8859-2
+
+! medium-r-normal-sans-12-120-75-75-m-70-iso8859-2
+
+
+! MEDIUM
+!--------------
+!Emacs.Fontset-1: -*-lucidatypewriter-medium-r-normal-*-18-*-*-*-*-*-fontset-1,\
+! cyrillic-iso8859-5:-*-courier-medium-r-normal-*-17-*-koi8-r
+
+
+! BELLO GRANDE
+!--------------
+Emacs.Fontset-1: -*-lucidatypewriter-medium-r-normal-*-20-*-*-*-*-*-fontset-1,\
+cyrillic-iso8859-5:-*-*-*-r-normal-*-25-*-*-*-*-*-*-r,
+
+!Emacs.Fontset-1: -*-lucidatypewriter-*-r-normal-*-20-*-*-*-*-*-fontset-1,\
+! cyrillic-koi8:-*-*-*-r-normal-*-25-*-*-*-*-*-*-r
+cyrillic-koi8:-cronyx-fixedz-*-r-normal--24-*-koi8-r*-*
+!cyrillic-iso8859-5:-*-fixed-medium-r-normal-*-24-*-*-*-*-*-iso8859-5
+
+!latin-iso8859-2: --user-medium-r-normal--19-160-72-72-m-110-iso8859-2
+!-*-lucidatypewriter-medium-r-normal-*-18-*-*-*-*-*-iso8859-2
+!-*-*-medium-r-normal-*-23-*-*-*-m-*-iso8859-2,\
+! latin-iso8859-9:-*-courier-medium-r-normal-*-17-*-koi8-r
+!  latin-iso8859-2: -*-lucidatypewriter-medium-r-normal-*-12-*-*-*-*-*-iso8859-2
+
+
+
+! INTLFONTS
+!--------------
+!Emacs.Fontset-3: -etl-fixed-medium-r-normal-*-14-*-*-*-*-*-fontset-3
+!Emacs.Fontset-4: -etl-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-4
+Emacs.Fontset-5: -etl-fixed-medium-r-normal-*-24-*-*-*-*-*-fontset-5
+
+
+
+!Emacs*sb_manager*background          : red
+! dimgray
+! ...the background
+!Emacs*sb_manager*troughColor         : dimgray
+Emacs.Background:  black
+Emacs.Foreground:  wheat
