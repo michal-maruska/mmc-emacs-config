@@ -1,3 +1,13 @@
+mmc-emacs-config (1.4) release; urgency=low
+
+  * mess about obsolete(?) "nodesktop" variable
+  * deb. don't fail on missing "clean" target
+  * deb. auto-dependencies
+  * Drop debian/control from Git. we keep the  *.in
+  * Install *el files as non-executable
+
+ -- Michal Maruska <mmaruska@gmail.com>  Sat, 16 Mar 2013 01:30:19 +0100
+
 mmc-emacs-config (1.3.1) lucid; urgency=low
 
   * fix for Git (frame-update-faces)
