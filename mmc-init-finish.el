@@ -61,7 +61,8 @@
     ;; (shell-command "x_setkeymap")
     (desktop-load-default)
     ;;(setq desktop-globals-to-save
-    (unless nodesktop
+    (unless (and (boundp 'nodesktop)
+		 nodesktop)
       (condition-case  er
           (desktop-read)
         ('t (message "desktop-read failed")))))
