@@ -74,7 +74,7 @@
 (unless running-xemacs
   (set-face-colors 'highlight "Black" "PaleGreen")
   (set-face-colors 'highlight "Black" "SpringGreen")
-  (set-face-colors 'modeline "Black" "SpringGreen")
+  (set-face-colors 'mode-line "Black" "SpringGreen")
 )
 
 ;;(unless running-xemacs
