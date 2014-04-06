@@ -50,7 +50,9 @@
 ;; fixme: why  -x only?
 (when (under-x)
   (require 'desktop)
-  (require 'mmc-desktop)
+
+  ;; this is obsolete:
+  ;;(require 'mmc-desktop)
   (when running-xemacs
     (setq desktop-basefilename ".xemacs.desktop"))
 
