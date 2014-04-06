@@ -1,3 +1,10 @@
+mmc-emacs-config (1.5) release; urgency=low
+
+  * Adapt to dropped mmc-desktop.
+  * Adapt to new face-name mode-line
+
+ -- Michal Maruska <mmaruska@gmail.com>  Mon, 07 Apr 2014 01:04:39 +0200
+
 mmc-emacs-config (1.4) release; urgency=low
 
   * mess about obsolete(?) "nodesktop" variable
