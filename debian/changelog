@@ -1,3 +1,10 @@
+mmc-emacs-config (1.6) release; urgency=low
+
+  * ftbfs -> debian/compat
+  * debian/control
+
+ -- Michal Maruska <mmaruska@gmail.com>  Fri, 18 Apr 2014 13:45:24 +0200
+
 mmc-emacs-config (1.5) release; urgency=low
 
   * Adapt to dropped mmc-desktop.
