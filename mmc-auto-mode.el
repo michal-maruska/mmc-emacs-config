@@ -24,7 +24,7 @@
 
          ("\\.kahua" . scheme-mode)
 
-;; fixme: these go after ...         
+;; fixme: these go after ...
 ;; everything under etc is very likely "# coments, and simple shell assignements"
          ("\\.zfunc" . sh-mode)              ;
          ("etc" . sh-mode)              ;
@@ -58,7 +58,7 @@
 	 ;; ??
 	 ("/tmp/foto/doc/[^/]+/[^/]+/$" . scan-mode)
 	 ("\\.css\\'" . css-mode)
-	 
+
 
 
 
@@ -67,15 +67,15 @@
          ("/etc/texmf/" . sh-mode)
          ("\\.tip$" . tex-mode)
 
-;; ??         
+;; ??
          ("make\\." . sh-mode)          ; make.conf/global etc...
-         
+
 ;; gentoo:
          ("/portage/" . sh-mode)
          ("/s/" . sh-mode)
          ("\\.ebuild$" . sh-mode)
-	 
-	 
+
+
          ("/share/zsh/" . sh-mode)
          ("/zsh/" . sh-mode)
                                         ;("/scheme/" . scheme-mode)
@@ -114,14 +114,14 @@
          ("\\.sawfish/rc$" . sawfish-mode)
 
 
-         ;; 
+         ;;
          ("etc" . sh-mode)
          ("\\.ebuild$" . sh-mode)
          ("/wiki/" . emacs-wiki-mode)
          )
        (list
         (cons
-         "\.ep$" 
+         "\.ep$"
          (if (string=  (user-login-name) "mmc")
              'cperl-mode
            'html-mode)))
