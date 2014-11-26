@@ -1,15 +1,9 @@
 ;; fixme:   break up this file!
 
-
-
 ;; from psql-elisp mode
 (defconst backup-by-copying-when-linked t)
 (setq kill-whole-line 't)
 
-
-
-;; And I know what keys to use, too.
-(setq suggest-key-bindings nil)
 
 ;; Don't display the top "menus"
 (unless (string-match "XEmacs" emacs-version)
@@ -35,6 +29,7 @@
       ;; (concat initial-scratch-message
       ;;    ";; Ciao Beta, qui per fare del Elisp\n")
       inhibit-startup-message 't)
+;; 2014: I confirm:
 (setq suggest-key-bindings 't)
 (setq resize-minibuffer-frame 't)
 
