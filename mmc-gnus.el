@@ -7,8 +7,10 @@
   "Center point in window and redisplay frame.
 Also do horizontal recentering."
   (interactive "P")
-  (when (and gnus-auto-center-summary
-	     (not (eq gnus-auto-center-summary 'vertical)))
+  (when (and
+	 (boundp 'gnus-auto-center-summary)
+	 gnus-auto-center-summary
+	 (not (eq gnus-auto-center-summary 'vertical)))
     (gnus-horizontal-recenter))
   ;; mmc:
   (my-recenter n))
@@ -274,12 +276,15 @@ Also do horizontal recentering."
      (lambda (item)
        (substitute-key [delete] "\C-d" item)
        (substitute-key "/" "\M- " item))
-     (list
-      gnus-summary-mode-map
-      gnus-summary-limit-map
-      gnus-summary-backend-map
-      ))
 
+      (delete nil
+	      (list
+	       gnus-summary-mode-map
+	       (if (boundp 'gnus-summary-limit-map)
+		   gnus-summary-limit-map)
+	       (if (boundp 'gnus-summary-backend-map)
+		   gnus-summary-backend-map)
+	       )))
     (define-key gnus-summary-mode-map [(control ?c) ?e] 'my-gnus-edit-subject)
     ))
 
