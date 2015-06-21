@@ -21,65 +21,65 @@ Also do horizontal recentering."
 (require 'mailcap)
 ;; /usr/share/emacs/site-lisp/ognus/gnus-agent.el
 
-;uncompface
+;; uncompface
 
 (setq gnus-select-method
-                                        ;      '(nntp "news.online.no")
-      
-                                        ; news.linuxfromscratch.org      
+      ;;      '(nntp "news.online.no")
+
+      ;; news.linuxfromscratch.org
       ;;      '(nnspool "/disk2/slrnpull/")
-                                        ;      '(nntp "news.edu.sollentuna.se")
+      ;;      '(nntp "news.edu.sollentuna.se")
 
 
-                                        ;      '(nntp "news.sourceforge.org")
-                                        ;      '(nntp "news.deja.com")
-                                        ;      '(nntp "news.postgresql.org")
+      ;;      '(nntp "news.sourceforge.org")
+      ;;      '(nntp "news.deja.com")
+      ;;      '(nntp "news.postgresql.org")
 
 
-                                        ;'(nntp "news.tin.it")
-                                        ;'(nntp "edu.technion.ac.il")
-                                        ;(nntp "bastion.laufenberg.com")
+      ;;'(nntp "news.tin.it")
+      ;;'(nntp "edu.technion.ac.il")
+      ;;(nntp "bastion.laufenberg.com")
       ;; afpa01.gulliver.fr
       ;; NO infosun2.rus.uni-stuttgart.de.  news.monad.net  p5.karlsruhe.netsurf.de newsfeed.pnl.gov
-                                        ;' (nntp "news.dyndns.org")
+      ;;' (nntp "news.dyndns.org")
 
       ;; IN-EXISTANT:
-                                        ;      '(nntp "cine88.cineca.it")
-                                        ;      '(nntp "genes.icgeb.trieste.it")
-                                        ;      '(nntp "news.uni-stuttgart.de")
-                                        ;      '(nntp "cma.cma.fr")
-                                        ;      '(nntp "nordita.dk")
-                                        ;>>>>>      '(nntp "VSB.CZ")
+      ;;      '(nntp "cine88.cineca.it")
+      ;;      '(nntp "genes.icgeb.trieste.it")
+      ;;      '(nntp "news.uni-stuttgart.de")
+      ;;      '(nntp "cma.cma.fr")
+      ;;      '(nntp "nordita.dk")
+      ;;>>>>>      '(nntp "VSB.CZ")
 
-                                        ;      '(nntp "news.worldonline.nl")
-                                        ;      '(nntp "nntp.gmd.de")
+      ;;      '(nntp "news.worldonline.nl")
+      ;;      '(nntp "nntp.gmd.de")
 
 
-                                        ;      '(nntp "news.informatik.uni-bremen.de")
+      ;;      '(nntp "news.informatik.uni-bremen.de")
 
-                                        ;      '(nntp "")
-                                        ;      '(nntp "")
-                                        ;      '(nntp "")
-                                        ;      '(nntp "")
+      ;;      '(nntp "")
+      ;;      '(nntp "")
+      ;;      '(nntp "")
+      ;;      '(nntp "")
 
-                                        ;      '(nntp "news.cs.tu-berlin.de")
-                                        ;      '(nntp "news.iol.it")
-                                        ;     '(nntp "news.tiscali.it")
-                                        ;      '(nntp "news.infostrada.it")
+      ;;      '(nntp "news.cs.tu-berlin.de")
+      ;;      '(nntp "news.iol.it")
+      ;;     '(nntp "news.tiscali.it")
+      ;;      '(nntp "news.infostrada.it")
 
 
       (cond ((string= user-login-name "mmc")
              '(nnmh "private" (nnmh-directory "~/mail/")))
             ('t
              ;;'(nnmh "private" (nnmh-directory "~/Mail/")) ;/var/spool/slrnpull/news/
-                                        ;'(nnbabyl "private" (nnbabyl-mbox-file "~/rmail/RMAIL")
-                                        ;(nnbabyl-get-new-mail nil))
-             '(nnmh "private" (nnmh-directory "~/Mail/"))
-             )))
+	     ;;'(nnbabyl "private" (nnbabyl-mbox-file "~/rmail/RMAIL")
+	     ;; (nnbabyl-get-new-mail nil))
+             '(nnmh "private" (nnmh-directory "~/Mail/")))))
 
 ; message-header-name-face
 
-;; news.infostrada.it!nntp.infostrada.it!xmission!hammer.uoregon.edu!logbridge.uoregon.edu!newsfeed.berkeley.edu!ucberkeley!news.ucsc.edu!smiths
+;; news.infostrada.it!nntp.infostrada.it!xmission!hammer.uoregon.edu!\
+;; logbridge.uoregon.edu!newsfeed.berkeley.edu!ucberkeley!news.ucsc.edu!smiths
 
 
 
@@ -93,7 +93,7 @@ Also do horizontal recentering."
 
 ;;; active file:
  ;; gnus-read-active-file
- 
+
 
 ;;; server buffer
 
@@ -105,35 +105,36 @@ Also do horizontal recentering."
  ;; p ... process mark
  ;; P ... indentation
  ;; 5y ... # of read, unticketd, non-dormant
- ;; t ... total # 
+ ;; t ... total #
 
 
  gnus-face-5 'gnus-face-5
  gnus-treat-display-xface 'head
 
- ;;; `summary'
+;;; `summary'
  gnus-extra-headers '(To Newsgroups)
- ;nnmail-extra-headers gnus-extra-headers
+ ;; nnmail-extra-headers gnus-extra-headers
 
  gnus-ignored-from-addresses
  (regexp-opt '("mmc@linux3.maruska.tin.it (Michal Maru‚¹ka)"))
  ;; "\\(mmc@\\(linux3\\.maruska\\.tin\\.it\\|maruska\\.dyndns\\.org\\)\\|Michal Maru‚¹ka\\)"
- gnus-summary-line-format   "%U%R%z%5{%d%}%I%( %[%4L: %-20,20f%]%) %s\n" ;"%U%R%z%I%(%[%4L: %-20,20f%]%) %s\n")
- ;gnus-summary-highlight
- ;gnus-summary-normal-unread-face
+ gnus-summary-line-format   "%U%R%z%5{%d%}%I%( %[%4L: %-20,20f%]%) %s\n"
+ ;;"%U%R%z%I%(%[%4L: %-20,20f%]%) %s\n")
+					;gnus-summary-highlight
+					;gnus-summary-normal-unread-face
  gnus-auto-select-first 'almost-quitly
- gnus-auto-select-same 't 
+ gnus-auto-select-same 't
 
 
  gnus-treat-buttonize 't		;100000 head
 
  gnus-treat-fill-article 't
 
- ;;; mime:
+;;; mime:
  ;; gnus-show-mime-method
  ;; gnus-show-mime
  ;; gnus-strict-mime
- ;gnus-summary-toggle-display-buttonized
+					;gnus-summary-toggle-display-buttonized
 
 ;;; general:
  gnus-message-archive-group "archive"
@@ -143,15 +144,14 @@ Also do horizontal recentering."
                                     (nnmh-be-safe nil)
                                     )
  ;; '(nnfolder "archive"
-;;             (nnfolder-directory   "~/Mail/archive")
-;;             (nnfolder-active-file "~/Mail/archive/active")
-;;                                         (nnfolder-get-new-mail nil)
-;;                                         (nnfolder-inhibit-expiry t))
+ ;;             (nnfolder-directory   "~/Mail/archive")
+ ;;             (nnfolder-active-file "~/Mail/archive/active")
+ ;;                                         (nnfolder-get-new-mail nil)
+ ;;                                         (nnfolder-inhibit-expiry t))
 
- 
  gnus-keep-backlog  100
  ;; gnus-default-subscribed-newsgroups nil
- gnus-large-newsgroup  30000 
+ gnus-large-newsgroup  30000
  )
 
 ;; (setq gnus-unbuttonized-mime-types nil)
@@ -179,16 +179,12 @@ Also do horizontal recentering."
     (search-forward-regexp "^subject:"))
   (end-of-line))
 
-
-
 (defun gnus-renumber-article-buffer ()
   "make the current (but on another frame) article buffer, irrelevant to gnus"
   (interactive)
   (with-current-buffer gnus-article-buffer
     ;"*Article*"
     (rename-uniquely)))
-
-
 
 (defmacro try-and-protect-buffer (body)
   `(let ((buffer (current-buffer))
@@ -207,7 +203,8 @@ Also do horizontal recentering."
 	 (buffer-live-p buffer))))
 
 (defun gnus-group-jump-to-group-select (prefix)
-  "select interactively a (new) group and show it. As a hint, display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
+  "select interactively a (new) group and show it. As a hint,
+display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
   (interactive "P")
   (if (or
        (not (gnus-loaded-p))
@@ -234,16 +231,9 @@ Also do horizontal recentering."
   (gnus-group-select-group prefix))
 
 
-
-
-
-
-
-
-
 (when nil
   (define-key gnus-summary-mode-map
-					;[(meta ? )]
+    ;;[(meta ? )]
     [(meta ?\ )]
     'gnus-summary-limit-map)
 
@@ -288,8 +278,6 @@ Also do horizontal recentering."
     (define-key gnus-summary-mode-map [(control ?c) ?e] 'my-gnus-edit-subject)
     ))
 
-
-
 ;; should be a macro
 
 
@@ -301,7 +289,7 @@ Also do horizontal recentering."
 
 (add-hook 'gnus-group-mode-hook
 	  'gnus-topic-mode)
-	  
+
 
 ;;;  `Hooks'
 (defun my-gnus-article-hook ()
