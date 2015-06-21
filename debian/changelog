@@ -1,3 +1,11 @@
+mmc-emacs-config (1.7) release; urgency=medium
+
+  * fix regexp to trigger html-mode.
+  * GNUS: Careful with obsolete symbols.
+  * reformat
+
+ -- Michal Maruska <mmaruska@gmail.com>  Sun, 21 Jun 2015 22:21:23 +0200
+
 mmc-emacs-config (1.6) release; urgency=low
 
   * ftbfs -> debian/compat
