@@ -79,7 +79,7 @@
   (define-key ctl-x-map "p" 'toggle-save-place))
 
 
-(message ".emacs finished")
+(message "mmc-init-finish.el finished")
 
 ;(dump-emacs)
 ;(member "emacs" command-line-args)
