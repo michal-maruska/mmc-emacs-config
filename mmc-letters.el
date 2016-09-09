@@ -25,13 +25,14 @@
 		    ;;"-*-lucidatypewriter-medium-r-normal-*-14-*-*-*-*-*-fontset-1"
 					;"-*-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-standard"
 		    ))
-  (set-frame-properties
-   ;; resize the frame:
-   (selected-frame)
-   '((top . 25)
-     (left . 3)
-     (width . 182)
-     (height . 76))))
+  (when nil
+    (modify-frame-parameters
+     ;; resize the frame:
+     (selected-frame)
+     '((top . 25)
+       (left . 3)
+       (width . 182)
+       (height . 76)))))
 
 (defun  medium-letters ()
   "MM's preference for MEDIUM letters under X11  1280x1024 "
