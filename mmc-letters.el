@@ -42,7 +42,7 @@
    "-*-*-*-*-*-*-20-*-*-*-*-*-*-5"
    )
   ;; "-*-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-standard"
-  (modify-frame-parameters  
+  (modify-frame-parameters
    (selected-frame)
    '((top . 25)
      (left . 3)
@@ -68,7 +68,7 @@
   (let* ((fontsize 20)
 	 (width (- (/ (x-display-pixel-width) (/ (* 2 fontsize) 3))
 		    2)) ;125
-	 (height (- (/ (x-display-pixel-height) (1+ fontsize)) 
+	 (height (- (/ (x-display-pixel-height) (1+ fontsize))
 		    (if running-xemacs 8 6))
 		) ;48
 	(font ;;"fontset-1"
@@ -79,7 +79,7 @@
     (unless (string-match "XEmacs" emacs-version)
       (condition-case error
 	  (set-frame-font  font)))
-    (modify-frame-parameters  
+    (modify-frame-parameters
      frame
      (list
       (cons 'width  width)
@@ -92,11 +92,11 @@
       ;;(cons 'height  (- (/ (x-display-pixel-height) 20) 5))
       ))
     (message "%d %d" width height)
-    (setq fill-column (- width 1)))) 
-; 
+    (setq fill-column (- width 1))))
+;
 
 
-'(modify-frame-parameters  
+'(modify-frame-parameters
      frame
      (list
       (cons 'width  width)
