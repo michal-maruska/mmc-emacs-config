@@ -3,16 +3,17 @@
 
 
 ;; create a new fontset.
-(unless (query-fontset "fontset-4") ;; fixme!
+(unless (query-fontset
+	 "fontset-4") ;; fixme!
   (create-fontset-from-fontset-spec
-   "-*-lucidatypewriter-bold-r-normal-*-14-*-*-*-*-*-fontset-4")
+   "-*-lucidatypewriter-*-r-normal-*-14-*-*-*-*-*-fontset-4")
 
     ;; I should force emacs (C part) to take -Medium- rather than -Bold- version.  and Bold for :bold faces!
   (set-fontset-font
    "fontset-4"
    `(,(decode-char 'ucs #x0400) . ,(decode-char 'ucs #x04ff))
    ;;"Cronyx-Helvetica-Bold-R-Normal-*-25-180-100-100-P-98-KOI8-R"
-   "*-*-bold-R-Normal-*-14-*-*-*-*-*-koi8-r")
+   "*-*-*-R-Normal-*-14-*-*-*-*-*-koi8-r")
   )
 
 
@@ -21,7 +22,7 @@
   "MM's preference for SMALLers under X11  1280x1024 "
   (interactive )
   (unless (string-match "XEmacs" emacs-version)
-    (set-frame-font "-*-lucidatypewriter-bold-r-normal-*-14-*-*-*-*-*-fontset-4"
+    (set-frame-font "-*-lucidatypewriter-*-r-normal-*-14-*-*-*-*-*-fontset-4"
 		    ;;"-*-lucidatypewriter-medium-r-normal-*-14-*-*-*-*-*-fontset-1"
 					;"-*-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-standard"
 		    ))
