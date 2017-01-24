@@ -1,10 +1,9 @@
-
-(message "site-start  starts!")
+(message "site-start starts!")
 
 ;; Still necessary? fixme!
 '(setq
    load-path
-   (append 
+   (append
     load-path
     (list
      (concat (getenv "activity_dir") "/emacs")
@@ -147,7 +146,7 @@
 (setq url-keep-history 't)
 
 
-;;; 
+;;;
 (setq ;;
  sql-postgres-options '("-n"  "-P" "pager=off" ) ;"--echo-all"
  sql-postgres-program
@@ -164,10 +163,8 @@
 
 (message "site-start.el  finished")
 
-
 (setq
   default-process-coding-system
   `(utf-8 . utf-8))
 
 (provide 'mmc-site-start)
-
