@@ -1,3 +1,12 @@
+mmc-emacs-config (1.9) release; urgency=medium
+
+  * new: mmc-whitespace
+  * clean up spaces
+  * "restore desktop" only after loading all elisp customization.
+  * tune debian priority of this elisp package
+
+ -- Michal Maruska <mmaruska@gmail.com>  Tue, 24 Jan 2017 12:08:12 +0100
+
 mmc-emacs-config (1.8) release; urgency=medium
 
   * Fix misleading tracing message
