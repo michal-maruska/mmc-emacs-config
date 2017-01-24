@@ -3,6 +3,8 @@
 # why this?
 DEB_AUTO_UPDATE_DEBIAN_CONTROL := yes
 
+override_dh_installemacsen:
+	dh_installemacsen --priority=52
 
 %:
 	dh $@
