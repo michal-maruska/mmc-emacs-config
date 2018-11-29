@@ -1,4 +1,6 @@
 (require 'whitespace)
+(require 'mmc-keys)
+
 (setq whitespace-style '(
                          ;; I want to see TABS used. as face
                          face
@@ -134,15 +136,16 @@
     (font-lock-flush)))
 
 (global-set-key (kbd "\C-x r W") 'whitespace-cleanup-region)
+(define-key my-global-keymap "$" 'whitespace-cleanup)
 (global-whitespace-mode 1)
 
 
 ;; ??
 (setq show-trailing-whitespace t)
+(setq-default show-trailing-whitespace t)
 ;; use M-x whitespace-cleanup-region
 ;;        xxx
 
 ;; sorry, shadowing ~/repo/emacs/mmc-emacs/mmc-simple.el
-(define-key my-global-keymap "$" 'whitespace-cleanup)
 
 (provide 'mmc-whitespace)
