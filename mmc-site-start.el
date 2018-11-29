@@ -167,4 +167,5 @@
   default-process-coding-system
   `(utf-8 . utf-8))
 
+(require 'mmc-whitespace)
 (provide 'mmc-site-start)
