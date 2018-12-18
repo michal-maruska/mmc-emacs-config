@@ -1,5 +1,6 @@
 ;;; MAIL
 (setq mail-header-separator "--text follows this line--")
+(setq message-default-mail-headers "Bcc:  Michal Maruska <michal@ruska.it>")
 
 ;;; misc
 (cond
