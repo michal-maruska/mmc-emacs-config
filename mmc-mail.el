@@ -5,9 +5,9 @@
 (cond
  ((string= user-login-name "beta")
   (setq user-full-name "Elisabetta de Carli"
-	user-mail-address "m@ruska.it"
-	message-default-headers ""; "Bcc: beta"
-	))
+        user-mail-address "m@ruska.it"
+        message-default-headers ""; "Bcc: beta"
+        ))
  ((string= user-login-name "mmc")
   (setq user-full-name "Michal Maru‚¹ka"
         user-mail-address "mmc@ruska.it"
@@ -24,10 +24,10 @@
 (eval-after-load "message"
   '(progn
      (set-face-foreground 'message-header-name-face
-					;message-header-xheader-face
-			  "gainsboro")
+                                        ;message-header-xheader-face
+                          "gainsboro")
      (set-face-foreground 'message-header-cc-face
-			  "aquamarine")))
+                          "aquamarine")))
 
 (defun my-mail-setup ()
   ""
@@ -51,19 +51,19 @@
 (defun mail-link-last ()
   "rename the current buffer to *ultimo mail*. If that is already used (not by an indirect buffer), then renuber..."
   (let ((buffer (current-buffer))
-	(nice-name "*ultimo mail*")
-	last last-base)
+        (nice-name "*ultimo mail*")
+        last last-base)
     (if (string= nice-name (buffer-name buffer))
-	(rename-buffer (generate-new-buffer-name nice-name)))
+        (rename-buffer (generate-new-buffer-name nice-name)))
     ;; clean
     (if (setq last (get-buffer nice-name))
-	(if (string= nice-name
-		     (if (setq last-base (buffer-base-buffer last))
-			 (buffer-name last-base)
-		       (buffer-name last)))
-	    (and (setq nice-name (generate-new-buffer-name nice-name))
-		 (message "the buffer %s already exists" nice-name))
-	  (kill-buffer last)))		;don't ask!!
+        (if (string= nice-name
+                     (if (setq last-base (buffer-base-buffer last))
+                         (buffer-name last-base)
+                       (buffer-name last)))
+            (and (setq nice-name (generate-new-buffer-name nice-name))
+                 (message "the buffer %s already exists" nice-name))
+          (kill-buffer last)))		;don't ask!!
     ;;
     (clone-indirect-buffer
      nice-name nil)))
