@@ -16,6 +16,7 @@
                          ;; space-mark space as dots.
                          ;; never tabs:
 
+                         space-after-tab
                          ;; for cleaning up:
                          ;; convert TABS -> spaces:
 
