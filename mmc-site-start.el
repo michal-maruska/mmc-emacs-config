@@ -37,7 +37,8 @@
 
 
 ;; This is needed on portege to select a valid font. fixme!
-(require 'mmc-letters)
+(when (under-x)
+  (require 'mmc-letters))
 
 
 (defun between (x min max)
