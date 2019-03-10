@@ -24,11 +24,13 @@
 
 (eval-after-load "message"
   '(progn
-     (set-face-foreground 'message-header-name-face
+     (when (facep 'message-header-name-face)
+       (set-face-foreground 'message-header-name-face
                                         ;message-header-xheader-face
-                          "gainsboro")
-     (set-face-foreground 'message-header-cc-face
-                          "aquamarine")))
+                            "gainsboro"))
+     (when (facep 'message-header-cc-face)
+       (set-face-foreground 'message-header-cc-face
+                            "aquamarine"))))
 
 (defun my-mail-setup ()
   ""
