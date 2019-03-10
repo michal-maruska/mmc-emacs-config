@@ -342,10 +342,11 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
    (define-key gnus-group-mode-map "f"
      (lookup-key gnus-group-mode-map [(control ?m)]))
 					;(when nil
-     
-   (set-face-foreground 'gnus-summary-normal-ticked-face "yellow1"
+
+   (when (facep 'gnus-summary-normal-ticked-face)
+     (set-face-foreground 'gnus-summary-normal-ticked-face "yellow1"
 					;"dark grey"
-			)
+                          ))
 					;"indian red"
    (custom-set-faces
     ;; Your init file should contain only one such instance.
