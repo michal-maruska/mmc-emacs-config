@@ -8,9 +8,9 @@
 Also do horizontal recentering."
   (interactive "P")
   (when (and
-	 (boundp 'gnus-auto-center-summary)
-	 gnus-auto-center-summary
-	 (not (eq gnus-auto-center-summary 'vertical)))
+         (boundp 'gnus-auto-center-summary)
+         gnus-auto-center-summary
+         (not (eq gnus-auto-center-summary 'vertical)))
     (gnus-horizontal-recenter))
   ;; mmc:
   (my-recenter n))
@@ -72,8 +72,8 @@ Also do horizontal recentering."
              '(nnmh "private" (nnmh-directory "~/mail/")))
             ('t
              ;;'(nnmh "private" (nnmh-directory "~/Mail/")) ;/var/spool/slrnpull/news/
-	     ;;'(nnbabyl "private" (nnbabyl-mbox-file "~/rmail/RMAIL")
-	     ;; (nnbabyl-get-new-mail nil))
+             ;;'(nnbabyl "private" (nnbabyl-mbox-file "~/rmail/RMAIL")
+             ;; (nnbabyl-get-new-mail nil))
              '(nnmh "private" (nnmh-directory "~/Mail/")))))
 
 ; message-header-name-face
@@ -120,8 +120,8 @@ Also do horizontal recentering."
  ;; "\\(mmc@\\(linux3\\.maruska\\.tin\\.it\\|maruska\\.dyndns\\.org\\)\\|Michal Maru‚¹ka\\)"
  gnus-summary-line-format   "%U%R%z%5{%d%}%I%( %[%4L: %-20,20f%]%) %s\n"
  ;;"%U%R%z%I%(%[%4L: %-20,20f%]%) %s\n")
-					;gnus-summary-highlight
-					;gnus-summary-normal-unread-face
+                                        ;gnus-summary-highlight
+                                        ;gnus-summary-normal-unread-face
  gnus-auto-select-first 'almost-quitly
  gnus-auto-select-same 't
 
@@ -134,7 +134,7 @@ Also do horizontal recentering."
  ;; gnus-show-mime-method
  ;; gnus-show-mime
  ;; gnus-strict-mime
-					;gnus-summary-toggle-display-buttonized
+                                        ;gnus-summary-toggle-display-buttonized
 
 ;;; general:
  gnus-message-archive-group "archive"
@@ -164,7 +164,7 @@ Also do horizontal recentering."
 
 ; gnus-article-decode-hook
 '(add-hook 'gnus-article-decode-hook
-	  'article-de-quoted-printable)
+          'article-de-quoted-printable)
 ;;; handy functions/commands:
 (defun my-gnus-edit-subject ()
   ""
@@ -175,7 +175,7 @@ Also do horizontal recentering."
   (goto-char (point-min))
   ;; go to subject:
   (let ((isearch-case-fold-search 't)
-	(case-fold-search 't))
+        (case-fold-search 't))
     (search-forward-regexp "^subject:"))
   (end-of-line))
 
@@ -188,19 +188,19 @@ Also do horizontal recentering."
 
 (defmacro try-and-protect-buffer (body)
   `(let ((buffer (current-buffer))
-	 (unwind-protect
-	     (save-excursion
-	       ,@body
-	       (setq ok 't))
-	   (unless ok
-	     (switch-to-buffer buffer))))))
+         (unwind-protect
+             (save-excursion
+               ,@body
+               (setq ok 't))
+           (unless ok
+             (switch-to-buffer buffer))))))
 
 (defun gnus-loaded-p ()
   ""
   (let* ((name "*Group*")
-	 (buffer (get-buffer name)))
+         (buffer (get-buffer name)))
     (and (bufferp buffer)
-	 (buffer-live-p buffer))))
+         (buffer-live-p buffer))))
 
 (defun gnus-group-jump-to-group-select (prefix)
   "select interactively a (new) group and show it. As a hint,
@@ -211,15 +211,15 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
        (not (functionp 'gnus-group-jump-to-group)))
       (gnus)
     (let ((buffer (current-buffer)) ;(w (window-configuration-to-register
-	  (ok nil))
+          (ok nil))
       (unwind-protect
-	  (save-excursion ;(save-window-excursion
-	    (switch-to-buffer "*Group*")
-	    (call-interactively 'gnus-group-jump-to-group)
-	    (gnus-group-select-group prefix)
-	    (setq ok 't))
-	(unless ok
-	  (switch-to-buffer buffer))))))
+          (save-excursion ;(save-window-excursion
+            (switch-to-buffer "*Group*")
+            (call-interactively 'gnus-group-jump-to-group)
+            (gnus-group-select-group prefix)
+            (setq ok 't))
+        (unless ok
+          (switch-to-buffer buffer))))))
 
 
 
@@ -238,10 +238,10 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
     'gnus-summary-limit-map)
 
   (lookup-key gnus-summary-mode-map
-	      ;"\M- "
-	      ;"/"
-	      [(control ?c)]; "\c-c"
-	      )
+              ;"\M- "
+              ;"/"
+              [(control ?c)]; "\c-c"
+              )
   ;gnus-summary-backend-map
   )
 
@@ -268,13 +268,13 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
        (substitute-key "/" "\M- " item))
 
       (delete nil
-	      (list
-	       gnus-summary-mode-map
-	       (if (boundp 'gnus-summary-limit-map)
-		   gnus-summary-limit-map)
-	       (if (boundp 'gnus-summary-backend-map)
-		   gnus-summary-backend-map)
-	       )))
+              (list
+               gnus-summary-mode-map
+               (if (boundp 'gnus-summary-limit-map)
+                   gnus-summary-limit-map)
+               (if (boundp 'gnus-summary-backend-map)
+                   gnus-summary-backend-map)
+               )))
     (define-key gnus-summary-mode-map [(control ?c) ?e] 'my-gnus-edit-subject)
     ))
 
@@ -288,7 +288,7 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
 ;(lookup-key gnus-summary-backend-map [delete])
 
 (add-hook 'gnus-group-mode-hook
-	  'gnus-topic-mode)
+          'gnus-topic-mode)
 
 
 ;;;  `Hooks'
@@ -299,7 +299,7 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
   )
 ;; gnus-article-mode-hook
 (add-hook 'gnus-article-mode-hook
-	  'my-gnus-article-hook)
+          'my-gnus-article-hook)
 
 
 ;;; MIME: (from the manual)
@@ -308,22 +308,22 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
     (with-temp-buffer
       (insert (mm-get-part handle))
       (write-region (point-min) (point-max)
-		    (read-file-name "Save jpeg to: ")))))
+                    (read-file-name "Save jpeg to: ")))))
 
 
 (setq gnus-article-mime-part-function nil
-					;'my-save-all-jpeg-parts
+                                        ;'my-save-all-jpeg-parts
       )
 
 (when nil
   (add-hook 'gnus-article-mode-hook	;gnus-article-mode-hook
-					;'ffap-gnus-hook)
-	    'my-gnus-article-hook)
+                                        ;'ffap-gnus-hook)
+            'my-gnus-article-hook)
   (remove-hook
    'gnus-article-mode-hook
-					;'ffap-gnus-hook)
+                                        ;'ffap-gnus-hook)
    'my-gnus-article-hook)
-					; (setq gnus-article-mode-hook nil)
+                                        ; (setq gnus-article-mode-hook nil)
   )
 
 ;; (setq gnus-summary-mode-hook (cdr gnus-summary-mode-hook))
@@ -335,26 +335,26 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
 '(progn
    ;; there was:  read-digest-group ??  gnus-summary-enter-digest-group
    (define-key gnus-summary-mode-map [(control ?d)] 'gnus-summary-delete-article)
-    
+
    (define-key gnus-summary-mode-map [(control ?c) ?>] (lookup-key gnus-summary-mode-map "Bm"))
    (define-key gnus-summary-mode-map [(control ?c) ?.] 'gnus-renumber-article-buffer)
-    
+
    (define-key gnus-group-mode-map "f"
      (lookup-key gnus-group-mode-map [(control ?m)]))
-					;(when nil
+                                        ;(when nil
 
    (when (facep 'gnus-summary-normal-ticked-face)
      (set-face-foreground 'gnus-summary-normal-ticked-face "yellow1"
-					;"dark grey"
+                                        ;"dark grey"
                           ))
-					;"indian red"
+                                        ;"indian red"
    (custom-set-faces
     ;; Your init file should contain only one such instance.
     '(gnus-header-subject-face ((t (:foreground "red1" :weight bold :height 1.2)))))
-					; (face-background 'holiday-face)
+                                        ; (face-background 'holiday-face)
    (make-face  'gnus-face-5)
    (set-face-background  'gnus-face-5 "chocolate4")
-					;(copy-face 'change-log-date-face 'gnus-face-5)		;gnus-face-5
+                                        ;(copy-face 'change-log-date-face 'gnus-face-5)		;gnus-face-5
    ))
 
 ;; gnus
@@ -363,9 +363,9 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
 (eval-after-load "gnus-art"
   '(progn
      (set-face-foreground 'gnus-header-content-face
-			  "lawn green"
-			  ;;"cyan"
-			  )))
+                          "lawn green"
+                          ;;"cyan"
+                          )))
 
 
 ;;; secondary:
@@ -373,7 +373,7 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
       nnbabyl-get-new-mail nil)
 
 ;; gnus-article-treat (customize group)
-;; 
+;;
 
 ; (setq gnus-treat-fill-article nil)
 
@@ -396,7 +396,7 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
     (lambda (key)
       (define-key key "t" 'gnus-mime-view-part-as-type-text))
     (list gnus-article-mode-map
-	  gnus-mime-button-map)))
+          gnus-mime-button-map)))
 
 (define-key gnus-article-mode-map "y" 'my-gnus-edit-subject)
 
@@ -414,7 +414,7 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
   (custom-set-variables
    '(gnus-default-subscribed-newsgroups
      (quote ("transmeta.sw" "transmeta.general" "transmeta.astro"
-	     "transmeta.perf" "transmeta.news.csn" "transmeta.emacs.users")))
+             "transmeta.perf" "transmeta.news.csn" "transmeta.emacs.users")))
    '(gnuserv-done-function (lambda (bufname)))
    '(gnus-read-active-file (quote some))
    '(gnus-get-new-news-hook nil)
@@ -425,19 +425,19 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
    '(gnus-verbose 10)
    '(gnus-article-display-hook
      (quote (gnus-article-hide-boring-headers
-	     gnus-article-remove-trailing-blank-lines
-	     gnus-smiley-display
-	     gnus-article-hide-headers-if-wanted
-	     gnus-article-hide-boring-headers
-	     gnus-article-treat-overstrike
-	     gnus-article-maybe-highlight
-	     gnus-article-display-x-face)))
+             gnus-article-remove-trailing-blank-lines
+             gnus-smiley-display
+             gnus-article-hide-headers-if-wanted
+             gnus-article-hide-boring-headers
+             gnus-article-treat-overstrike
+             gnus-article-maybe-highlight
+             gnus-article-display-x-face)))
    '(gnus-subscribe-newsgroup-method (quote gnus-subscribe-zombies))
    '(gnus-check-bogus-newsgroups t)
    '(gnus-check-new-newsgroups nil)
 
    '(gnus-save-killed-list t)
-   
+
    '(display-time-mail-balloon-gnus-group-face ((nil (:foreground "seagreen1"))))
    )
   )
@@ -447,8 +447,8 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
 (when nil
   (setq gnus-posting-styles '())
   (add-to-list 'gnus-posting-styles
-	       '((header "supersedes" ".")
-		 ("Fcc" "whatever"))))
+               '((header "supersedes" ".")
+                 ("Fcc" "whatever"))))
 ; gnus-pers.el
 
 
@@ -484,8 +484,8 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
   gnus-simplify-subject-functions
   gnus-summary-gather-exclude-subject
   (setq gnus-summary-thread-gathering-function
-	;gnus-gather-threads-by-subject
-	'gnus-gather-threads-by-references)
+        ;gnus-gather-threads-by-subject
+        'gnus-gather-threads-by-references)
   )
 
 
@@ -516,11 +516,11 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
 
   (condition-case error-var		;we have to survive. next time maybe it's better
       (when (and (eq major-mode 'gnus-summary-mode)
-		 gnus-summary-auto-show-mode)
-	(let ((number (gnus-summary-article-number)))
-	  (unless (eq number gnus-reposition-current-article-number)
-	    (setq gnus-reposition-current-article-number number)
-	    (gnus-summary-show-article))))
+                 gnus-summary-auto-show-mode)
+        (let ((number (gnus-summary-article-number)))
+          (unless (eq number gnus-reposition-current-article-number)
+            (setq gnus-reposition-current-article-number number)
+            (gnus-summary-show-article))))
     (error 't)))
 
 
@@ -533,8 +533,8 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
 (setq gnus-ignored-from-addresses
         (regexp-opt
          '("mmc@maruska.dyndns"
-	   "mmc@linux11.maruska.tin.it"
-	   "com@maruska.dyndns")))
+           "mmc@linux11.maruska.tin.it"
+           "com@maruska.dyndns")))
 
 
 (setq gnus-newsgroup-name "mail")
