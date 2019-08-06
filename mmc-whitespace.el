@@ -1,5 +1,6 @@
 (require 'whitespace)
-(require 'mmc-keys)
+(require 'mmc-keys) ;; my-global-keymap
+(require 'mmc-simple)
 
 (setq whitespace-style '(
                          ;; I want to see TABS used. as face
