@@ -1,3 +1,18 @@
+mmc-emacs-config (1.11) release; urgency=medium
+
+  * new emacs has no whitespace-indent-tabs-mode
+  * Stop using gnus-summary-normal-ticked-face -- it's gone in emacs
+  * spaces
+  * stop using faces message-header-cc-face and 'message-header-name-face
+  * improve upstream fontset-name-p to avoid type error (= 0 nil)
+  * Use window-font-width instead of accessing the font as a list
+  * untabify cyrillic.el
+  * use 18 font when invoking external browser -- elinks
+  * untabify/space
+  * mmc-whitespace needs mmc-simple
+
+ -- Michal Maruska <mmaruska@gmail.com>  Tue, 06 Aug 2019 13:41:11 +0200
+
 mmc-emacs-config (1.10) release; urgency=medium
 
   * mmc-whitespace: override the C-xx$ key, show-trailing-whitespace
