@@ -1,6 +1,23 @@
 
 ;;; Hacks to ensure good (large) cyrillic font in the fontset(s)
 
+;; fix a bug int:
+;; /usr/share/emacs/27.0.50/lisp/international/fontset.el
+(defun fontset-name-p (fontset)
+  "Return non-nil if FONTSET is valid as fontset name.
+A valid fontset name should conform to XLFD (X Logical Font Description)
+with \"fontset-SOMETHING\" in `<CHARSET_REGISTRY>' field.
+A fontset alias name recorded in `fontset-alias-alist' is also a valid
+fontset name."
+  (or (and (string-match xlfd-tight-regexp fontset)
+           (let* ((registry
+                  (match-string (1+ xlfd-regexp-registry-subnum) fontset))
+                  (match (string-match "\\`fontset-" registry)))
+             (and match ;; <<< must check this
+                  (= 0 match))))
+      (consp (rassoc fontset fontset-alias-alist))))
+
+
 (when (under-x)
   ;; if the user has already resized the frame, this would force another change:
   ;;(big-letters)
