@@ -32,8 +32,11 @@ fontset name."
       (when (fontset-name-p font)
 	(let (
 	      ;;(font-height (aref (fontset-info font) 1))
-	      (font-width (aref (fontset-info font) 1))
-	      )
+	      (font-width
+               (window-font-width ) ;; (selected-window) font)
+               ;;&optional window face
+               ;;(aref (fontset-info font) 1))
+	      ))
 	  ;; fixme: some pxsizes are not available!
 	  (cond
 	   ((between font-width 22 27)
