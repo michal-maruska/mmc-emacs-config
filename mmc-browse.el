@@ -9,7 +9,7 @@
       "-geometry"  "90x52+100"
       "-j"
       "-ls"
-      "-fn" "-*-lucidatypewriter-medium-r-normal-*-20-*-*-*-*-*-*"
+      "-fn" "-*-lucidatypewriter-medium-r-normal-*-18-*-*-*-*-*-*"
       "-title" "elinks"
       "-e" "elinks"))
 
@@ -28,7 +28,7 @@
        ;;"+ls"
        "-j"
        ;; "-ls"
-       "-fn" "-*-lucidatypewriter-medium-r-normal-*-20-*-*-*-*-*-*"
+       "-fn" "-*-lucidatypewriter-medium-r-normal-*-18-*-*-*-*-*-*"
        "-title" "elinks"
        "-e" "elinks" "-session-ring" "0"))
 
