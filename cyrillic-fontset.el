@@ -24,38 +24,38 @@ fontset name."
   (when (eq (framep (selected-frame)) 'x)
 
     (let* ((font			;"-*-lucidatypewriter-medium-r-normal-*-18-*-*-*-*-*-fontset-7"
-	    ;; bug: what if the fontset does not exist!  then we divide by zero (below)!
-	    (frame-parameter (selected-frame) 'font)
-					;"fontset-1"
-	    ;; (aref (fontset-info (frame-parameter (selected-frame) 'font)) 1)
-	    ))
+            ;; bug: what if the fontset does not exist!  then we divide by zero (below)!
+            (frame-parameter (selected-frame) 'font)
+                                        ;"fontset-1"
+            ;; (aref (fontset-info (frame-parameter (selected-frame) 'font)) 1)
+            ))
       (when (fontset-name-p font)
-	(let (
-	      ;;(font-height (aref (fontset-info font) 1))
-	      (font-width
+        (let (
+              ;;(font-height (aref (fontset-info font) 1))
+              (font-width
                (window-font-width ) ;; (selected-window) font)
                ;;&optional window face
                ;;(aref (fontset-info font) 1))
-	      ))
-	  ;; fixme: some pxsizes are not available!
-	  (cond
-	   ((between font-width 22 27)
-	    (setq font-width 25))
-	   ((between font-width 19 21)
-	    (setq font-width 20))
-	   )
-      
-	  (set-fontset-font
-	   ;; current fontset:
-	   font ;; (frame-parameter nil 'font)
-	   `(,(decode-char 'ucs #x0400) . ,(decode-char 'ucs #x04ff))
-	   ;;"Cronyx-Helvetica-Bold-R-Normal-*-25-180-100-100-P-98-KOI8-R"
-	   (format "*-*-medium-R-*-*-%d-*-*-*-*-*-koi8-r" font-width)
-	   ;; Normal
-	   ;;`(nil . "koi8-r") ;; "koi8-r"
-	   ))
-	(format "*-*-medium-R-*-*-%d-*-*-*-*-*-koi8-r" font-width))
-      )
+              ))
+          ;; fixme: some pxsizes are not available!
+          (cond
+           ((between font-width 22 27)
+            (setq font-width 25))
+           ((between font-width 19 21)
+            (setq font-width 20))
+           )
+
+          (set-fontset-font
+           ;; current fontset:
+           font ;; (frame-parameter nil 'font)
+           `(,(decode-char 'ucs #x0400) . ,(decode-char 'ucs #x04ff))
+           ;;"Cronyx-Helvetica-Bold-R-Normal-*-25-180-100-100-P-98-KOI8-R"
+           (format "*-*-medium-R-*-*-%d-*-*-*-*-*-koi8-r" font-width)
+           ;; Normal
+           ;;`(nil . "koi8-r") ;; "koi8-r"
+           )
+          (format "*-*-medium-R-*-*-%d-*-*-*-*-*-koi8-r" font-width))
+        ))
 
 ;;; How to make bold?
 
