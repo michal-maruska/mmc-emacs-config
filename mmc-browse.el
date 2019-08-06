@@ -1,11 +1,11 @@
 ;;; See:   ~/.emacs.custom.el
 
 ;;; Generic:
-(setq browse-url-generic-program "xterm" 
-      browse-url-generic-args 
-      (list 
+(setq browse-url-generic-program "xterm"
+      browse-url-generic-args
+      (list
       "+sb"
-      "-sl" "0" 
+      "-sl" "0"
       "-geometry"  "90x52+100"
       "-j"
       "-ls"
@@ -14,8 +14,8 @@
       "-e" "elinks"))
 
 
-(setq browse-url-generic-program "rxvt" 
-      browse-url-generic-args 
+(setq browse-url-generic-program "rxvt"
+      browse-url-generic-args
       (list
        "-geometry" "100x60"
 
@@ -38,14 +38,14 @@
   ""
   (interactive)
   (let ((browse-url-browser-function
-	 'browse-url-netscape))
+         'browse-url-netscape))
     (call-interactively 'browse-url-of-buffer)))
 ;; (setq browse-url-browser-function 'browse-url-netscape)
 
 
 ;; config!
 (if (or (string= user-login-name "mmc")
-	(string= user-login-name "michal"))
+        (string= user-login-name "michal"))
     (setq browse-url-browser-function 'browse-url-generic)
   (setq browse-url-browser-function 'browse-url-netscape))
 
@@ -72,25 +72,25 @@ used instead of `browse-url-new-window-flag'."
   ;; include at least commas; presumably also close parens.
   (while (string-match "[,)]" url)
     (setq url (replace-match
-	       (format "%%%x" (string-to-char (match-string 0 url))) t t url)))
+               (format "%%%x" (string-to-char (match-string 0 url))) t t url)))
   (let* ((process-environment (browse-url-process-environment))
          (process (apply 'start-process
-			 (concat "netscape " url) nil
-			 browse-url-netscape-program
-			 (append
-			  browse-url-netscape-arguments
-			  (if (eq window-system 'w32)
-			      (list url)
-			    (append
-			     (if new-window '("-noraise"))
-			     (list "-remote"
-				   (concat "openURL(" url
-					   (if (browse-url-maybe-new-window
-						new-window)
-					       ",new-window")
-					   ")"))))))))
+                         (concat "netscape " url) nil
+                         browse-url-netscape-program
+                         (append
+                          browse-url-netscape-arguments
+                          (if (eq window-system 'w32)
+                              (list url)
+                            (append
+                             (if new-window '("-noraise"))
+                             (list "-remote"
+                                   (concat "openURL(" url
+                                           (if (browse-url-maybe-new-window
+                                                new-window)
+                                               ",new-window")
+                                           ")"))))))))
     (set-process-sentinel process
-			  `(lambda (process change)
-			     (browse-url-netscape-sentinel process ,url)))))
+                          `(lambda (process change)
+                             (browse-url-netscape-sentinel process ,url)))))
 
 (provide 'mmc-browse)
