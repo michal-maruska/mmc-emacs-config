@@ -63,7 +63,7 @@
       (lambda ()
         ;; FIXME: necessary ?
         ;; (shell-command "x_setkeymap")
-        (desktop-load-default)
+        ;; fixme: no more defined? (desktop-load-default)
         ;;(setq desktop-globals-to-save
         (unless (and (boundp 'nodesktop)
                      nodesktop)
