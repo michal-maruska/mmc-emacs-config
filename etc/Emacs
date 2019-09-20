@@ -51,7 +51,7 @@ cyrillic-koi8:-cronyx-fixedz-*-r-normal--24-*-koi8-r*-*
 !--------------
 !Emacs.Fontset-3: -etl-fixed-medium-r-normal-*-14-*-*-*-*-*-fontset-3
 !Emacs.Fontset-4: -etl-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-4
-Emacs.Fontset-5: -etl-fixed-medium-r-normal-*-24-*-*-*-*-*-fontset-5
+!Emacs.Fontset-5: -etl-fixed-medium-r-normal-*-24-*-*-*-*-*-fontset-5
 
 
 

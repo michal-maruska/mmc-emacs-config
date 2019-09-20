@@ -137,17 +137,33 @@
     (font-lock-add-keywords nil whitespace-font-lock-keywords t)
     (font-lock-flush)))
 
+;; is this some "region" map?
 (global-set-key (kbd "\C-x r W") 'whitespace-cleanup-region)
 (define-key my-global-keymap "$" 'whitespace-cleanup)
+
+;; fails in:
+;; GNU Emacs 24.5.1 (x86_64-pc-linux-gnu, GTK+ Version 3.22.5) of 2017-01-01 on binet, modified by Debian
+;; (void-function font-lock-flush)
 (global-whitespace-mode 1)
 
 
-;; ??
 (setq show-trailing-whitespace t)
 (setq-default show-trailing-whitespace t)
 ;; use M-x whitespace-cleanup-region
 ;;        xxx
 
-;; sorry, shadowing ~/repo/emacs/mmc-emacs/mmc-simple.el
+(defun toggle-indent-tabs-mode ()
+  "Switch `indent-tabs-mode' inside the buffer"
+  (interactive)
+  (let ((mode-value (not indent-tabs-mode))
+        )
+    (normal-mode)
+    ;; this will reset it!
+    (setq indent-tabs-mode mode-value)
+    (when t                             ;nil
+      (font-lock-mode -1)
+      (whitespace-mode -1)              ; (call-interactively
+      (whitespace-mode t)
+      (font-lock-mode 1))))
 
 (provide 'mmc-whitespace)

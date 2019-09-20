@@ -75,13 +75,15 @@
 
 
   (when (member "-gnus" command-line-args)
-    (require 'mmc-gnuserv)
-    (my-gnuserv-start 2))
+    (add-hook 'after-init-hook
+      (lambda ()
+        (require 'mmc-gnuserv)
+        (my-gnuserv-start 2)))
 
-  (add-hook 'kill-emacs-hook 'desktop-kill)
-  (require 'saveplace)
-  (define-key ctl-x-map "p" 'toggle-save-place))
-
+    (require 'saveplace)
+    (define-key ctl-x-map "p" 'toggle-save-place)
+    )
+  )
 
 (message "mmc-init-finish.el finished")
 

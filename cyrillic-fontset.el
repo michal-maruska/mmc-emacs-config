@@ -1,4 +1,3 @@
-
 ;;; Hacks to ensure good (large) cyrillic font in the fontset(s)
 
 ;; fix a bug int:

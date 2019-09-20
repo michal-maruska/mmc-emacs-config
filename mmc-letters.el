@@ -16,6 +16,13 @@
    "*-*-*-R-Normal-*-14-*-*-*-*-*-koi8-r")
   )
 
+(set-fontset-font
+ "fontset-4"
+ ()
+ "*-*-*-R-Normal-*-14-*-*-*-*-*-koi8-r")
+
+(create-fontset-from-fontset-spec
+   "-*-lucidatypewriter-bold-r-normal-*-18-*-*-*-*-*-fontset-5")
 
 
 (defun  small-letters ()
@@ -23,9 +30,9 @@
   (interactive )
   (unless (string-match "XEmacs" emacs-version)
     (set-frame-font "-*-lucidatypewriter-*-r-normal-*-14-*-*-*-*-*-fontset-4"
-		    ;;"-*-lucidatypewriter-medium-r-normal-*-14-*-*-*-*-*-fontset-1"
-					;"-*-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-standard"
-		    ))
+                    ;;"-*-lucidatypewriter-medium-r-normal-*-14-*-*-*-*-*-fontset-1"
+                    ;;"-*-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-standard"
+                    ))
   (when nil
     (modify-frame-parameters
      ;; resize the frame:
@@ -40,7 +47,9 @@
   (interactive)
   (set-frame-font
                                         ;"-Misc-Fixed-Medium-R-Normal--15-140-75-75-C-90-ISO8859-1"
-   "-*-*-*-*-*-*-20-*-*-*-*-*-*-5"
+					;"-*-*-*-*-*-*-20-*-*-*-*-*-*-5"
+   "-*-lucidatypewriter-*-r-normal-*-16-*-*-*-*-*-fontset-5"
+   ; "-*-lucidatypewriter-medium-r-normal-*-18-*-*-*-*-*-fontset-1"
    )
   ;; "-*-fixed-medium-r-normal-*-16-*-*-*-*-*-fontset-standard"
   (modify-frame-parameters
@@ -50,6 +59,12 @@
      (width . 158)
      (height . 60))))
 
+
+(set-fontset-font
+ "fontset-5"
+ `(,(decode-char 'ucs #x0400) . ,(decode-char 'ucs #x04ff))
+ ;;"Cronyx-Helvetica-Bold-R-Normal-*-25-180-100-100-P-98-KOI8-R"
+ "*-*-*-R-Normal-*-16-*-*-*-*-*-koi8-r")
 
 
 (defun medium-size ()

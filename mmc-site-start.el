@@ -1,5 +1,3 @@
-(message "site-start starts!")
-
 ;; Still necessary? fixme!
 '(setq
    load-path
