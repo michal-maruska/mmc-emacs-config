@@ -1,3 +1,10 @@
+mmc-emacs-config (1.12) release; urgency=medium
+
+  * Stop using desktop: desktop-load-default
+  * new: toggle-indent-tabs-mode
+
+ -- Michal Maruska <mmaruska@gmail.com>  Fri, 27 Sep 2019 13:10:39 +0200
+
 mmc-emacs-config (1.11) release; urgency=medium
 
   * new emacs has no whitespace-indent-tabs-mode
