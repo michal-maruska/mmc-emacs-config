@@ -12,6 +12,7 @@
 ;;(load "mmc-mail.el")
 (require 'mmc-mail)
 
+(require 'mmc-whitespace)
 
 ;; Files from `mmc-emacs-config'
 (require 'mmc-browse)
