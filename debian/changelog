@@ -1,3 +1,10 @@
+mmc-emacs-config (1.13) release; urgency=medium
+
+  * fix the name in debian/remove
+  * register/invoke mmc-whitespace
+
+ -- Michal Maruska <mmaruska@gmail.com>  Sun, 20 Oct 2019 21:33:08 +0200
+
 mmc-emacs-config (1.12) release; urgency=medium
 
   * Stop using desktop: desktop-load-default
