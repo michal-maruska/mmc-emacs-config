@@ -118,4 +118,19 @@
 (describe-face 'outline-2)
 (describe-face 'font-lock-function-name-face)
 
+
+;;; ediff unreadable:
+;; (describe-face 'ediff-even-diff-A) light grey
+;; after this it all turned readable again? NO
+;; (set-face-background 'ediff-even-diff-A "Orange")
+(set-face-background 'ediff-odd-diff-A "grey12")
+
+;; I don't see much point in A & B being different.
+;; odd ... slightly. non-current yes, passive so less contrast.
+(set-face-background 'ediff-odd-diff-B "grey12") ;; this one. non-current B. what is odd?
+(set-face-background 'ediff-even-diff-B "grey15") ;; indeed non-current & B & even
+(set-face-background 'ediff-even-diff-A "grey15") ;; indeed non-current & B & even
+;; OrangeRed
+
+
 (provide 'mmc-faces)
