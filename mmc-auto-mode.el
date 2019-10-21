@@ -1,4 +1,3 @@
-
 '(setcdr
  (rassoc 'psql-mode auto-mode-alist)
  'sql-mode)
@@ -33,31 +32,31 @@
          ("etc/zsh" . sh-mode)
 
 
-	 ("\\.p?sql$" . psql-mode )
-	 ("\\.py$" . python-mode )
-	 ("\\.sed" . awk-mode)
-	 ("\\.in" . m4-mode)
-	 ;;;
-	 ("\\.sawfishrc$" . sawfish-mode)
-	 ("\\.jl$" . sawfish-mode)
-	 ("/sawfish/$" . sawfish-mode)
+         ("\\.p?sql$" . psql-mode )
+         ("\\.py$" . python-mode )
+         ("\\.sed" . awk-mode)
+         ("\\.in" . m4-mode)
+         ;;;
+         ("\\.sawfishrc$" . sawfish-mode)
+         ("\\.jl$" . sawfish-mode)
+         ("/sawfish/$" . sawfish-mode)
 ;(add-to-set auto-mode-alist '("\\.l$" . flex-mode))
 ;(add-to-set! auto-mode-alist '("\\.y$" . bison-mode))
-	 ("/conf/[^/]*$" . sh-mode)
-	 (".conf$" . sh-mode)
-	 ("/home/mmc/configure/.*$" . sh-mode)
-	 ;("\\.jl" . emacs-lisp-mode)
-	 ("rc$" . sh-mode)
-	 ("\\.cfg" . sh-mode)
+         ("/conf/[^/]*$" . sh-mode)
+         (".conf$" . sh-mode)
+         ("/home/mmc/configure/.*$" . sh-mode)
+         ;("\\.jl" . emacs-lisp-mode)
+         ("rc$" . sh-mode)
+         ("\\.cfg" . sh-mode)
 ;;; Last resort: directories:
 
 ;;19 May 01  : cannot stand it anymore
-;; 	 ("/perl/" . perl-mode)
+;;       ("/perl/" . perl-mode)
 ;; i need more intelligent
-	 ("\\.html$" . hm--html-mode)	;XEmacs !!!!
-	 ;; ??
-	 ("/tmp/foto/doc/[^/]+/[^/]+/$" . scan-mode)
-	 ("\\.css\\'" . css-mode)
+         ("\\.html$" . hm--html-mode)	;XEmacs !!!!
+         ;; ??
+         ("/tmp/foto/doc/[^/]+/[^/]+/$" . scan-mode)
+         ("\\.css\\'" . css-mode)
 
 
 
