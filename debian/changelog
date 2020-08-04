@@ -1,3 +1,11 @@
+mmc-emacs-config (1.15) release; urgency=medium
+
+  * ediff faces: make more contrast between even/odd?
+  * tabs/spaces
+  * toggle-indent-tabs-mode: when restarting the current Major mode, don't trigger autodetection, but use the value
+
+ -- Michal Maruska <mmaruska@gmail.com>  Tue, 04 Aug 2020 23:12:21 +0200
+
 mmc-emacs-config (1.13) release; urgency=medium
 
   * fix the name in debian/remove
