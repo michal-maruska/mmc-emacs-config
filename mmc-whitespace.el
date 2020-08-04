@@ -155,9 +155,9 @@
 (defun toggle-indent-tabs-mode ()
   "Switch `indent-tabs-mode' inside the buffer"
   (interactive)
-  (let ((mode-value (not indent-tabs-mode))
-        )
-    (normal-mode)
+  (let ((mode major-mode)
+        (mode-value (not indent-tabs-mode)))
+    (funcall mode)
     ;; this will reset it!
     (setq indent-tabs-mode mode-value)
     (when t                             ;nil
