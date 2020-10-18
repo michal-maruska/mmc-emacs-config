@@ -24,7 +24,10 @@
                          ;; fixme: this displays 8 spaces in face!
                          ;; indentation::space ;; only if indent-tabs-mode is t & spaces
                          indentation ;; << ALL spaces
-                         empty
+
+                         ;; I don't like this:
+                         ;; empty
+
                          ;; face
                          ))
 
