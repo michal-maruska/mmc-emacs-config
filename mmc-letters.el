@@ -77,6 +77,12 @@
     (cons 'height 40)
     )))
 
+;; Emacs.Fontset-1: -*-lucidatypewriter-medium-r-normal-*-20-*-*-*-*-*-fontset-1,\
+;; cyrillic-iso8859-5:-*-*-*-r-normal-*-25-*-*-*-*-*-*-r,
+;; cyrillic-koi8:-cronyx-fixedz-*-r-normal--24-*-koi8-r*-*
+(create-fontset-from-fontset-spec
+       "-*-lucidatypewriter-*-r-normal-*-34-*-*-*-*-*-fontset-2")
+
 ;; This one is finally parametrized by the X.
 (defun  big-letters ()
   "MM's preference for BIG letters under X11  1280x1024 "
