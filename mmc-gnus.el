@@ -470,12 +470,13 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
 ;(defvar gnus-auto-show-mode nil "")
 ;;; not for xemacs:
 (unless running-xemacs
-  (easy-mmode-define-minor-mode
+  (define-minor-mode
    gnus-summary-auto-show-mode
    "gnus summary: show the article after each command"
-   nil
-   "Auto"
-   gnus-summary-auto-show-mode-map
+   ;; ?
+   :init-value nil
+   :lighter "Auto"
+   :keymap gnus-summary-auto-show-mode-map
    'gnus-summary-auto-show-mode-init)
   (define-key gnus-summary-mode-map [(control ?c) ?2] 'gnus-summary-auto-show-mode)
   )
