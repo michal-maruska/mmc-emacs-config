@@ -17,7 +17,7 @@
 
 (add-hook
  'Info-mode-hook
- '(lambda ()
+ #'(lambda ()
                                         ;(turn-on-font-lock)
     (message "Running Info-mode hook")
     (copy-face 'font-lock-important 'info-xref)
