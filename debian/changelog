@@ -1,3 +1,15 @@
+mmc-emacs-config (1.16) release; urgency=medium
+
+  [ Michal Maruska ]
+  * Disable showing the empty lines @ bob & eob
+  * Created a big fontset-2
+  * spaces
+  * quote lambda with #'
+  * use keyword arguments to easy-mmode-define-minor-mode
+  * debian: upgrade to 11
+
+ --  <mmaruska@gmail.com>  Sat, 08 Jul 2023 15:01:42 +0200
+
 mmc-emacs-config (1.15) release; urgency=medium
 
   * ediff faces: make more contrast between even/odd?
