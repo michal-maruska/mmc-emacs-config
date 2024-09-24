@@ -33,13 +33,13 @@
       ;; fixme: i am loosing it, why?!
       (condition-case nil
           (copy-face
-	   ;;'widget-button-face
-	   ;; 'bold
+           ;;'widget-button-face
+           ;; 'bold
            'bold-italic
-	   'highlight-current-line-face)
-	(error 't))))
+           'highlight-current-line-face)
+        (error 't))))
 
-;; 
+;;
 (copy-face 'bold 'highline-face)
 (copy-face 'bold 'highlight-current-line-face)
 
@@ -61,14 +61,14 @@
 
 ; after-make-frame-functions
 (add-hook
- 'after-make-frame-functions 
+ 'after-make-frame-functions
  'highlight-in-frame)
 
 
 (defun highlight-in-frame (frame)
   ""
   (hl nil))
-	     
+
 
 (defun change-highlight-face (prefix)
   ""
