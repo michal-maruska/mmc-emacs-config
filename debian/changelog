@@ -1,3 +1,11 @@
+mmc-emacs-config (1.17) release; urgency=medium
+
+  * spaces
+  * drop mmc-highlight.el in favour of hl-line-mode builtin
+  * mmc-browse: use rxvt with default fonts
+
+ -- Michal Maruska <mmaruska@gmail.com>  Sat, 14 Dec 2024 11:11:34 +0100
+
 mmc-emacs-config (1.16) release; urgency=medium
 
   [ Michal Maruska ]
