@@ -357,20 +357,9 @@ display the *Groups* buffer, for the duration of gnus-group-jump-to-group"
                                         ;(copy-face 'change-log-date-face 'gnus-face-5)		;gnus-face-5
    ))
 
-;; gnus
-;(require 'gnus-art)
-
-(eval-after-load "gnus-art"
-  '(progn
-     (set-face-foreground 'gnus-header-content-face
-                          "lawn green"
-                          ;;"cyan"
-                          )))
-
-
 ;;; secondary:
-(setq nnbabyl-mbox-file "~/RMAIL"
-      nnbabyl-get-new-mail nil)
+  (setq nnbabyl-mbox-file "~/RMAIL"
+        nnbabyl-get-new-mail nil)
 
 ;; gnus-article-treat (customize group)
 ;;
