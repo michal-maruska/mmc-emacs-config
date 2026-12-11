@@ -1,3 +1,9 @@
+mmc-emacs-config (1.19) unstable; urgency=medium
+
+  * mmc-letters: clean up
+
+ -- Michal Maruska <mmaruska@gmail.com>  Fri, 11 Dec 2026 12:31:10 +0100
+
 mmc-emacs-config (1.18) release; urgency=medium
 
   * gnus: 2026: (error "Invalid face" gnus-header-content-face)
