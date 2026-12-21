@@ -46,10 +46,9 @@
          (point-min-marker))
     (set (make-local-variable 'whitespace-eob-marker)
          (point-max-marker))
-    (set (make-local-variable 'whitespace-buffer-changed)
-         nil)
+
     (add-hook 'post-command-hook #'whitespace-post-command-hook nil t)
-    (add-hook 'before-change-functions #'whitespace-buffer-changed nil t)
+    ;; (add-hook 'before-change-functions #'whitespace-buffer-changed nil t)
     ;; Add whitespace-mode color into font lock.
     (setq
      whitespace-font-lock-keywords
