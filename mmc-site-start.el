@@ -1,3 +1,5 @@
+(require 'mmc-vc)
+(require 'mmc-auto-mode)
 ;; Still necessary? fixme!
 '(setq
    load-path

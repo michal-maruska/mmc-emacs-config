@@ -4,9 +4,6 @@
 (setq load-path (cons (concat "/usr/share/emacs/site-lisp/mmc-emacs-config") load-path))
 ;;(setq load-path (cons (concat "@SITELISP@") load-path))
 
-(require 'mmc-vc)
-(require 'mmc-auto-mode)
-
 ;; or load ?
 (require 'mmc-site-start)
 
