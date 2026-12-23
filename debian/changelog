@@ -1,3 +1,9 @@
+mmc-emacs-config (1.22) unstable; urgency=medium
+
+  * cyrillic-fontset: must be loaded only when X ready
+
+ -- Michal Maruska <mmaruska@gmail.com>  Thu, 24 Dec 2026 00:05:02 +0100
+
 mmc-emacs-config (1.21) unstable; urgency=medium
 
   * cyrillic-fontset: hl-line customization (lift-up)
