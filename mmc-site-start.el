@@ -44,6 +44,7 @@
 (when (under-x)
   (add-hook 'before-init-hook
     (lambda ()
+      (load "cyrillic-fontset")
       (require 'mmc-letters))))
 
 
@@ -52,7 +53,6 @@
   (and (<= x max)
        (<= min x)))
 
-(load "cyrillic-fontset")
 (global-hl-line-mode 1)
 ;(hl-line-mode 1)
 
