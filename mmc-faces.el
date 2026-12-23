@@ -115,8 +115,8 @@
 (set-face-foreground 'outline-2 "PaleGreen")
 (set-face-attribute 'outline-2 nil :box nil)
 ; 'outline-temp
-(describe-face 'outline-2)
-(describe-face 'font-lock-function-name-face)
+;(describe-face 'outline-2)
+;(describe-face 'font-lock-function-name-face)
 
 
 ;;; ediff unreadable:
