@@ -12,15 +12,14 @@
 
 ;;; pcl-cvs
 ;; 01 Jun 01
-(defvar ctl-x-ctl-c-map (make-sparse-keymap)
-  "kill-emacs or save-buffers-kill-emacs is used only once !!
-Don't bind it! but the key combination is quite good.")
+(defvar-keymap ctl-x-ctl-c-map
+  :doc "kill-emacs or save-buffers-kill-emacs is used only once !!
+Don't bind it! but the key combination is quite good."
+  "e" #'cvs-examine
+  "s" #'cvs-status
+  "p" #'publish
+  )
 
-(global-set-key  [(control ?x) (control ?c)] ctl-x-ctl-c-map)
-(define-key ctl-x-ctl-c-map "e" 'cvs-examine)
-(define-key ctl-x-ctl-c-map "s" 'cvs-status)
-
-(define-key ctl-x-ctl-c-map "p" 'publish)
-
+(global-set-key (kbd "C-x C-c") ctl-x-ctl-c-map)
 
 (provide 'mmc-vc)
