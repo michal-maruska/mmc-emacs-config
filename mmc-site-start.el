@@ -1,5 +1,9 @@
+;; -*- lexical-binding: t; -*-
+(require 'mmc-simple)
+
 (require 'mmc-vc)
 (require 'mmc-auto-mode)
+
 ;; Still necessary? fixme!
 '(setq
    load-path
@@ -38,7 +42,9 @@
 
 ;; This is needed on portege to select a valid font. fixme!
 (when (under-x)
-  (require 'mmc-letters))
+  (add-hook 'before-init-hook
+    (lambda ()
+      (require 'mmc-letters))))
 
 
 (defun between (x min max)
@@ -51,22 +57,16 @@
 ;(hl-line-mode 1)
 
 (unless (under-x)
-  (copy-face 'bold 'highlight))
+  (if (facep 'bold)
+      '(copy-face 'bold 'highlight)))
 
 
 ;;; Colors .. faces ..
-
-;; (load "my-font-lock.el")
 (require 'mmc-faces)
 
-
-
 (when (under-x)
-  ;;  BIG LETTERS
-  (require 'mmc-letters)
   (require 'mmc-palette)
   )
-
 
 
 ;;; Load some commands, hooks
@@ -88,35 +88,19 @@
 (require 'mmc-time)
 (autoload 'insert-date "mmc-time" "insert the today's date at the point" 't  nil)
 
-
-
-
-;;; My RMAIL settings:
-;(load "my-rmail.el")
-
 ;;; Some value-added comodities (desktop, dial,)
 ;; skype!
 ;; (require 'dial)
-
-
 (global-set-key [(alt ?s)] 'scan-go-to)
 (autoload 'scan-go-to "scan")
-
-
-
 
 ;(run-wo-fail
  ;(unless running-xemacs
 ; (load "calc_init"))
 
 (load "mmc-gnus")
-;(load "my-m4")
-
 
 ;; see the file /usr/share/default.css !!!
-
-(require 'ffap)				; load the package
-
 
 ;;;
 (when nil
@@ -146,7 +130,6 @@
 ;; (load "my-handy.el")
 (setq url-keep-history 't)
 
-
 ;;;
 (setq ;;
  sql-postgres-options '("-n"  "-P" "pager=off" ) ;"--echo-all"
@@ -162,11 +145,12 @@
 ;(open-dribble-file (concat "~/.dribble_" (system-name)))
 
 
-(message "site-start.el  finished")
-
 (setq
   default-process-coding-system
   `(utf-8 . utf-8))
 
 (require 'mmc-whitespace)
+
 (provide 'mmc-site-start)
+(message "site-start.el  finished")
+
